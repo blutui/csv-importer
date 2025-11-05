@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": {
+    "migrate": "node migrate-posts.mjs",
+    "sync-post-fields": "node sync-post-fields.mjs",
+    "import-collection-from-csv": "node import-collection-from-csv.mjs",
+    "import-posts-from-csv": "node import-posts-from-csv.mjs"
+  }
+}
